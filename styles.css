@@ -197,10 +197,30 @@ main {
   background: #faf7f2;
   border-left: 3px solid var(--gold);
   padding: 0.55rem 0.85rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
   font-size: 0.92rem;
   border-radius: 0 8px 8px 0;
   color: var(--text);
+}
+
+/* Seller info */
+.seller {
+  background: #f8f6f2;
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+  margin-bottom: 1.1rem;
+}
+
+.seller-name {
+  font-size: 0.88rem;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+.seller-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.4;
 }
 
 /* Button */
@@ -349,6 +369,69 @@ main {
   font-size: 0.95rem;
   line-height: 1.6;
   color: #1a1a1a;
+}
+
+/* Resources / Parts */
+.resources {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.resources h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
+
+.resources-intro {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 1.2rem;
+}
+
+.resource-group {
+  margin-bottom: 1.1rem;
+}
+
+.resource-group:last-child {
+  margin-bottom: 0;
+}
+
+.resource-group h3 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.resource-links a {
+  display: inline-block;
+  background: #f0ece6;
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.resource-links a:hover {
+  background: var(--navy);
+  color: #fff;
 }
 
 /* Mobile */
