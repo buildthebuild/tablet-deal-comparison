@@ -3,281 +3,212 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Android Tablet Lot Comparison – Specs + Repair Cost</title>
+  <title>Tablet Deal Comparison</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+
   <header>
-    <h1>Android Tablet Lot Comparison</h1>
-    <p class="subtitle">Specs • Price per unit • Screen repair parts cost</p>
-    <p class="note">Click any <span class="help-icon">?</span> next to a spec for a plain-English explanation.</p>
+    <h1>Tablet Deal Comparison</h1>
+    <p class="subtitle">Compare price, specs, and screen repair costs</p>
   </header>
 
-  <!-- Summary Table -->
+  <!-- Quick Summary -->
   <section class="summary">
-    <h2>Quick Comparison</h2>
-    <div class="table-wrapper">
-      <table>
-        <thead>
-          <tr>
-            <th>Lot</th>
-            <th>Qty</th>
-            <th>Total Price</th>
-            <th>Per Unit</th>
-            <th>Screen Parts</th>
-            <th>Best For</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Samsung Tab A7 Lite<br><small>SM-T227U</small></td>
-            <td>5</td>
-            <td>$219.00</td>
-            <td class="price">$43.80</td>
-            <td>$19.50</td>
-            <td>Lowest per-unit cost</td>
-          </tr>
-          <tr>
-            <td>Samsung Tab A7 Lite<br><small>SM-T227U</small></td>
-            <td>7</td>
-            <td>$438.90</td>
-            <td class="price">$62.70</td>
-            <td>$19.50</td>
-            <td>More units available</td>
-          </tr>
-          <tr>
-            <td>TCL Tab 8 Plus<br><small>9138S</small></td>
-            <td>10</td>
-            <td class="muted">See listing</td>
-            <td class="muted">—</td>
-            <td>$17.42</td>
-            <td>Largest quantity + cheaper screens</td>
-          </tr>
-        </tbody>
-      </table>
+    <h2>At a Glance</h2>
+    <div class="summary-grid">
+      <div class="summary-item">
+        <span class="label">Best Price / Unit</span>
+        <span class="value">$43.80</span>
+        <span class="detail">Samsung · Lot of 5</span>
+      </div>
+      <div class="summary-item">
+        <span class="label">Cheapest Screen Parts</span>
+        <span class="value">$17.42</span>
+        <span class="detail">TCL Tab 8 Plus</span>
+      </div>
+      <div class="summary-item">
+        <span class="label">Most Units</span>
+        <span class="value">10</span>
+        <span class="detail">TCL Tab 8 Plus</span>
+      </div>
     </div>
   </section>
 
-  <!-- Cards -->
-  <main class="cards">
+  <!-- Options -->
+  <main>
 
-    <!-- Card 1 -->
-    <article class="card" id="lot1">
-      <div class="card-header samsung">
-        <h2>Samsung Galaxy Tab A7 Lite</h2>
-        <span class="badge">Lot of 5</span>
+    <!-- Option 1 -->
+    <article class="option">
+      <div class="option-header">
+        <div>
+          <h2>Samsung Galaxy Tab A7 Lite</h2>
+          <p class="model">SM-T227U · T-Mobile · Gray</p>
+        </div>
+        <span class="qty">Lot of 5</span>
       </div>
-      <div class="card-body">
-        <p class="model">Model: <strong>SM-T227U</strong> (T-Mobile / Gray)</p>
-        <p class="price-line">
-          <span class="total">$219.00</span> total
-          <span class="per">→ <strong>$43.80</strong> per tablet</span>
-        </p>
-        <p class="repair">
-          Screen repair parts: <strong>$19.50</strong> each
-        </p>
-        <a class="listing-link" href="https://www.ebay.com/itm/178434191040" target="_blank" rel="noopener">View eBay Listing →</a>
 
-        <h3>Key Specs</h3>
-        <ul class="specs">
-          <li>
-            <span class="label">Screen Size</span>
-            <span class="value">8.7"</span>
-            <button class="help" data-tip="screen-size" aria-label="What does screen size mean?">?</button>
-          </li>
-          <li>
-            <span class="label">Resolution</span>
-            <span class="value">800 × 1340</span>
-            <button class="help" data-tip="resolution" aria-label="What does resolution mean?">?</button>
-          </li>
-          <li>
-            <span class="label">Processor</span>
-            <span class="value">MediaTek Helio P22T (Octa-core)</span>
-            <button class="help" data-tip="processor" aria-label="What does the processor do?">?</button>
-          </li>
-          <li>
-            <span class="label">RAM</span>
-            <span class="value">3 GB</span>
-            <button class="help" data-tip="ram" aria-label="What is RAM?">?</button>
-          </li>
-          <li>
-            <span class="label">Storage</span>
-            <span class="value">32 GB (expandable)</span>
-            <button class="help" data-tip="storage" aria-label="What is storage?">?</button>
-          </li>
-          <li>
-            <span class="label">Battery</span>
-            <span class="value">5100 mAh</span>
-            <button class="help" data-tip="battery" aria-label="What does battery capacity mean?">?</button>
-          </li>
-          <li>
-            <span class="label">Android Version</span>
-            <span class="value">Android 11 → upgradable to 14</span>
-            <button class="help" data-tip="android" aria-label="Why does Android version matter?">?</button>
-          </li>
-          <li>
-            <span class="label">Connectivity</span>
-            <span class="value">4G LTE + Wi-Fi</span>
-            <button class="help" data-tip="connectivity" aria-label="What does connectivity mean?">?</button>
-          </li>
-          <li>
-            <span class="label">Cameras</span>
-            <span class="value">8 MP rear / 2 MP front</span>
-            <button class="help" data-tip="cameras" aria-label="Camera quality explanation">?</button>
-          </li>
-        </ul>
+      <div class="price-block">
+        <div class="main-price">$219.00 <span>total</span></div>
+        <div class="unit-price">$43.80 per tablet</div>
+      </div>
+
+      <div class="repair-cost">
+        Screen repair parts: <strong>$19.50</strong> each
+      </div>
+
+      <a class="btn" href="https://www.ebay.com/itm/178434191040" target="_blank" rel="noopener">
+        View Listing on eBay →
+      </a>
+
+      <div class="specs">
+        <div class="spec">
+          <span>Screen</span>
+          <span>8.7" · 800×1340 <button class="help" data-tip="screen">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Processor</span>
+          <span>Helio P22T Octa-core <button class="help" data-tip="processor">?</button></span>
+        </div>
+        <div class="spec">
+          <span>RAM / Storage</span>
+          <span>3 GB / 32 GB <button class="help" data-tip="memory">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Battery</span>
+          <span>5100 mAh <button class="help" data-tip="battery">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Android</span>
+          <span>11 → up to 14 <button class="help" data-tip="android">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Connectivity</span>
+          <span>4G LTE + Wi-Fi <button class="help" data-tip="connectivity">?</button></span>
+        </div>
       </div>
     </article>
 
-    <!-- Card 2 -->
-    <article class="card" id="lot2">
-      <div class="card-header samsung">
-        <h2>Samsung Galaxy Tab A7 Lite</h2>
-        <span class="badge">Lot of 7</span>
+    <!-- Option 2 -->
+    <article class="option">
+      <div class="option-header">
+        <div>
+          <h2>Samsung Galaxy Tab A7 Lite</h2>
+          <p class="model">SM-T227U · Unlocked · Gray</p>
+        </div>
+        <span class="qty">Lot of 7</span>
       </div>
-      <div class="card-body">
-        <p class="model">Model: <strong>SM-T227U</strong> (T-Mobile Unlocked / Gray)</p>
-        <p class="price-line">
-          <span class="total">$438.90</span> total <small>(or Best Offer)</small>
-          <span class="per">→ <strong>$62.70</strong> per tablet</span>
-        </p>
-        <p class="repair">
-          Screen repair parts: <strong>$19.50</strong> each
-        </p>
-        <a class="listing-link" href="https://www.ebay.com/itm/336701009217" target="_blank" rel="noopener">View eBay Listing →</a>
 
-        <h3>Key Specs</h3>
-        <ul class="specs">
-          <li>
-            <span class="label">Screen Size</span>
-            <span class="value">8.7"</span>
-            <button class="help" data-tip="screen-size">?</button>
-          </li>
-          <li>
-            <span class="label">Resolution</span>
-            <span class="value">800 × 1340</span>
-            <button class="help" data-tip="resolution">?</button>
-          </li>
-          <li>
-            <span class="label">Processor</span>
-            <span class="value">MediaTek Helio P22T (Octa-core)</span>
-            <button class="help" data-tip="processor">?</button>
-          </li>
-          <li>
-            <span class="label">RAM</span>
-            <span class="value">3 GB</span>
-            <button class="help" data-tip="ram">?</button>
-          </li>
-          <li>
-            <span class="label">Storage</span>
-            <span class="value">32 GB (expandable)</span>
-            <button class="help" data-tip="storage">?</button>
-          </li>
-          <li>
-            <span class="label">Battery</span>
-            <span class="value">5100 mAh</span>
-            <button class="help" data-tip="battery">?</button>
-          </li>
-          <li>
-            <span class="label">Android Version</span>
-            <span class="value">Android 11 → upgradable to 14</span>
-            <button class="help" data-tip="android">?</button>
-          </li>
-          <li>
-            <span class="label">Connectivity</span>
-            <span class="value">4G LTE + Wi-Fi (Unlocked)</span>
-            <button class="help" data-tip="connectivity">?</button>
-          </li>
-          <li>
-            <span class="label">Cameras</span>
-            <span class="value">8 MP rear / 2 MP front</span>
-            <button class="help" data-tip="cameras">?</button>
-          </li>
-        </ul>
+      <div class="price-block">
+        <div class="main-price">$438.90 <span>total</span></div>
+        <div class="unit-price">$62.70 per tablet</div>
+      </div>
+
+      <div class="repair-cost">
+        Screen repair parts: <strong>$19.50</strong> each
+      </div>
+
+      <a class="btn" href="https://www.ebay.com/itm/336701009217" target="_blank" rel="noopener">
+        View Listing on eBay →
+      </a>
+
+      <div class="specs">
+        <div class="spec">
+          <span>Screen</span>
+          <span>8.7" · 800×1340 <button class="help" data-tip="screen">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Processor</span>
+          <span>Helio P22T Octa-core <button class="help" data-tip="processor">?</button></span>
+        </div>
+        <div class="spec">
+          <span>RAM / Storage</span>
+          <span>3 GB / 32 GB <button class="help" data-tip="memory">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Battery</span>
+          <span>5100 mAh <button class="help" data-tip="battery">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Android</span>
+          <span>11 → up to 14 <button class="help" data-tip="android">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Connectivity</span>
+          <span>4G LTE + Wi-Fi (Unlocked) <button class="help" data-tip="connectivity">?</button></span>
+        </div>
       </div>
     </article>
 
-    <!-- Card 3 -->
-    <article class="card" id="lot3">
-      <div class="card-header tcl">
-        <h2>TCL Tab 8 Plus</h2>
-        <span class="badge">Lot of 10</span>
+    <!-- Option 3 -->
+    <article class="option">
+      <div class="option-header">
+        <div>
+          <h2>TCL Tab 8 Plus</h2>
+          <p class="model">9138S · Verizon Unlocked · A-stock</p>
+        </div>
+        <span class="qty">Lot of 10</span>
       </div>
-      <div class="card-body">
-        <p class="model">Model: <strong>9138S</strong> (Verizon Unlocked / A-stock)</p>
-        <p class="price-line">
-          <span class="total muted">Check current price on listing</span>
-        </p>
-        <p class="repair">
-          Screen repair parts: <strong>≈ $17.42</strong> each
-        </p>
-        <a class="listing-link" href="https://www.ebay.com/itm/227489470342" target="_blank" rel="noopener">View eBay Listing →</a>
 
-        <h3>Key Specs</h3>
-        <ul class="specs">
-          <li>
-            <span class="label">Screen Size</span>
-            <span class="value">8.0"</span>
-            <button class="help" data-tip="screen-size">?</button>
-          </li>
-          <li>
-            <span class="label">Resolution</span>
-            <span class="value">800 × 1280</span>
-            <button class="help" data-tip="resolution">?</button>
-          </li>
-          <li>
-            <span class="label">Processor</span>
-            <span class="value">MediaTek MT8768A (Octa-core)</span>
-            <button class="help" data-tip="processor">?</button>
-          </li>
-          <li>
-            <span class="label">RAM</span>
-            <span class="value">4 GB</span>
-            <button class="help" data-tip="ram">?</button>
-          </li>
-          <li>
-            <span class="label">Storage</span>
-            <span class="value">64 GB (expandable)</span>
-            <button class="help" data-tip="storage">?</button>
-          </li>
-          <li>
-            <span class="label">Battery</span>
-            <span class="value">5500 mAh</span>
-            <button class="help" data-tip="battery">?</button>
-          </li>
-          <li>
-            <span class="label">Android Version</span>
-            <span class="value">Android 13</span>
-            <button class="help" data-tip="android">?</button>
-          </li>
-          <li>
-            <span class="label">Connectivity</span>
-            <span class="value">4G LTE + Wi-Fi (Unlocked)</span>
-            <button class="help" data-tip="connectivity">?</button>
-          </li>
-          <li>
-            <span class="label">Cameras</span>
-            <span class="value">8 MP rear / 5 MP front</span>
-            <button class="help" data-tip="cameras">?</button>
-          </li>
-        </ul>
+      <div class="price-block">
+        <div class="main-price muted">Check listing for price</div>
+        <div class="unit-price">10 tablets available</div>
+      </div>
+
+      <div class="repair-cost">
+        Screen repair parts: <strong>≈ $17.42</strong> each
+      </div>
+
+      <a class="btn" href="https://www.ebay.com/itm/227489470342" target="_blank" rel="noopener">
+        View Listing on eBay →
+      </a>
+
+      <div class="specs">
+        <div class="spec">
+          <span>Screen</span>
+          <span>8.0" · 800×1280 <button class="help" data-tip="screen">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Processor</span>
+          <span>MT8768A Octa-core <button class="help" data-tip="processor">?</button></span>
+        </div>
+        <div class="spec">
+          <span>RAM / Storage</span>
+          <span>4 GB / 64 GB <button class="help" data-tip="memory">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Battery</span>
+          <span>5500 mAh <button class="help" data-tip="battery">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Android</span>
+          <span>13 <button class="help" data-tip="android">?</button></span>
+        </div>
+        <div class="spec">
+          <span>Connectivity</span>
+          <span>4G LTE + Wi-Fi (Unlocked) <button class="help" data-tip="connectivity">?</button></span>
+        </div>
       </div>
     </article>
+
   </main>
 
-  <!-- Tooltip / Modal -->
+  <footer>
+    <p>Prices and availability change. Always verify on the listing.</p>
+    <p>Screen costs shown are for <strong>parts only</strong>.</p>
+  </footer>
+
+  <!-- Tooltip -->
   <div id="tooltip" class="tooltip" hidden>
-    <div class="tooltip-content">
-      <button class="close-tip" aria-label="Close">×</button>
-      <h4 id="tip-title"></h4>
+    <div class="tooltip-box">
+      <button class="close" aria-label="Close">×</button>
+      <h3 id="tip-title"></h3>
       <p id="tip-body"></p>
     </div>
   </div>
-
-  <footer>
-    <p>Built for easy decision-making. Prices and availability change — always verify on the eBay listing.</p>
-    <p>Screen repair costs are for <strong>parts only</strong> (labor not included).</p>
-  </footer>
 
   <script src="script.js"></script>
 </body>
