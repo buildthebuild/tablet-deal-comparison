@@ -1,76 +1,55 @@
-// Plain-English explanations for each spec
+// Plain-English explanations
 const tips = {
-  "screen-size": {
-    title: "Screen Size",
-    body: "The diagonal measurement of the screen in inches. Larger screens are better for watching videos and reading, while smaller ones (like 8\") are more portable and pocket-friendly."
+  screen: {
+    title: "Screen Size & Resolution",
+    body: "The size of the display (in inches) and how sharp it is. Higher resolution numbers mean clearer text and images. These are solid HD screens for everyday use and streaming."
   },
-  "resolution": {
-    title: "Resolution",
-    body: "How many pixels the screen has (width × height). Higher numbers mean sharper text and images. 800×1280 / 800×1340 is standard HD for budget tablets — clear enough for everyday use but not as crisp as premium tablets."
+  processor: {
+    title: "Processor",
+    body: "The chip that runs the tablet. These octa-core MediaTek processors handle browsing, video, and light apps well. They are entry-level, so heavy games or lots of open apps will feel slower."
   },
-  "processor": {
-    title: "Processor (CPU)",
-    body: "The 'brain' of the tablet. An octa-core chip can handle multiple tasks at once. These MediaTek chips are entry-level — fine for browsing, streaming, and light apps, but they will struggle with heavy games or many apps open at the same time."
+  memory: {
+    title: "RAM & Storage",
+    body: "RAM is working memory (more = smoother multitasking). Storage is where apps and files live. 32 GB fills up fast; 64 GB is better. Both support microSD cards so you can easily add more space."
   },
-  "ram": {
-    title: "RAM (Memory)",
-    body: "Temporary working memory. More RAM lets the tablet keep more apps open smoothly. 3 GB is basic (can feel slow with many apps). 4 GB is noticeably better for multitasking on budget tablets."
+  battery: {
+    title: "Battery",
+    body: "Higher mAh usually means longer battery life. 5100–5500 mAh on these tablets typically lasts a full day of mixed use. Brightness and video streaming affect actual life the most."
   },
-  "storage": {
-    title: "Storage",
-    body: "Where apps, photos, and files are saved. 32 GB fills up quickly. 64 GB gives more breathing room. Both models support microSD cards so you can easily add extra storage (photos, videos, offline movies)."
-  },
-  "battery": {
-    title: "Battery Capacity (mAh)",
-    body: "Higher number usually means longer battery life. 5100–5500 mAh on an 8–8.7\" tablet typically gives a full day of mixed use (browsing + video). Actual life depends on brightness and what you do."
-  },
-  "android": {
+  android: {
     title: "Android Version",
-    body: "The operating system version. Newer versions get better security and features. The Samsung Tab A7 Lite can be updated to Android 14. The TCL Tab 8 Plus ships with Android 13. Higher versions are preferable for longer support and app compatibility."
+    body: "The operating system version. Newer is better for security and features. The Samsung can update to Android 14. The TCL ships with Android 13. Higher versions keep apps working longer."
   },
-  "connectivity": {
+  connectivity: {
     title: "Connectivity",
-    body: "How the tablet connects to the internet. Wi-Fi only works near a router. 4G LTE lets you use mobile data anywhere (needs a SIM card and plan). 'Unlocked' means it can work with most carriers."
-  },
-  "cameras": {
-    title: "Cameras",
-    body: "Useful for video calls and basic photos. 8 MP rear is decent for documents or quick shots. Front cameras (2–5 MP) are mainly for Zoom/FaceTime. These are not high-end camera tablets."
+    body: "How the tablet gets online. 4G LTE lets you use a mobile data plan anywhere (needs a SIM). Wi-Fi works at home or public networks. Unlocked means it works with most carriers."
   }
 };
 
-// Elements
 const tooltip = document.getElementById("tooltip");
 const tipTitle = document.getElementById("tip-title");
 const tipBody = document.getElementById("tip-body");
-const closeBtn = document.querySelector(".close-tip");
+const closeBtn = document.querySelector(".close");
 
-// Open tooltip
 document.querySelectorAll(".help").forEach(btn => {
   btn.addEventListener("click", () => {
     const key = btn.dataset.tip;
     const data = tips[key];
     if (!data) return;
-
     tipTitle.textContent = data.title;
     tipBody.textContent = data.body;
     tooltip.hidden = false;
   });
 });
 
-// Close tooltip
 function closeTooltip() {
   tooltip.hidden = true;
 }
 
 closeBtn.addEventListener("click", closeTooltip);
-
 tooltip.addEventListener("click", (e) => {
   if (e.target === tooltip) closeTooltip();
 });
-
-// Close on Escape key
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !tooltip.hidden) {
-    closeTooltip();
-  }
+  if (e.key === "Escape" && !tooltip.hidden) closeTooltip();
 });
