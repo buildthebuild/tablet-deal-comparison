@@ -9,7 +9,7 @@ Focuses on:
 
 ## Live Site
 
-**https://theonesgh.github.io/tablet-deal-comparison/**
+GitHub Pages is enabled from the `main` branch root (`/`). The Pages API reports `html_url` as **http://mytablet.help/** (custom domain `mytablet.help`, HTTPS certificate state `approved`).
 
 ## Files
 
@@ -20,10 +20,24 @@ Focuses on:
 | `script.js`   | Interactive tooltips for the ? buttons       |
 | `README.md`   | This file                                    |
 
-## How to use / edit
+## How to use / edit (Windows PowerShell)
 
-- Open `index.html` in any browser to view locally.
-- To add a new lot: copy one of the `<article class="card">` blocks and update the values.
+There is no build step. The site is the files in the repo root (`index.html`, `styles.css`, `script.js`).
+
+```powershell
+Set-Location path\to\tablet-deal-comparison
+Invoke-Item .\index.html
+```
+
+`Invoke-Item` opens `index.html` in your default browser. Alternatively, from this folder:
+
+```powershell
+python -m http.server 8080
+```
+
+Then open `http://localhost:8080/` in a browser.
+
+- To add a new lot: copy one of the `<article class="card">` blocks in `index.html` and update the values.
 - To change a tip explanation: edit the `tips` object in `script.js`.
 - Prices and repair costs are hardcoded for clarity — update them when listings change.
 
